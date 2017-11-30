@@ -100,4 +100,4 @@ int binsearch(int arr[],int low,int mid)
     return binsearch(arr,low,mid-1);
 }
 ``` 
-[Common Time complexities](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Comparison_computational_complexity.svg/250px-Comparison_computational_complexity.svg.png)
+![Common Time complexities](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Comparison_computational_complexity.svg/250px-Comparison_computational_complexity.svg.png)
