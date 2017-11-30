@@ -1,4 +1,4 @@
-#Recursion
+# Recursion
 Recursion is a technique by which a function repeatedly calls itself (Or a different function) to have a effect similar to a loop.
 
 A Recursive function in it's most basic form consists of two parts.
