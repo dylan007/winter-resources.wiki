@@ -1,14 +1,16 @@
+The C++ STL or standard template library is a collection of standard data structures and algorithms. This makes it easier for a competitive programming write code quickly and without many bugs.For competitive coding , a good understanding of the STL is important.
+As you practice, you will come across uses of many STL functions and start understanding when you can use a particular function or container from the STL.Here, I will cover the basics of STL to get you started. After this, you can look up things as when you come across them will practicing.
+
 ### Header Files
 To import all the functionalities of the STL, use
 ```cpp
 #include<bits/stdc++.h>
 ```
-
 instead of
 ```cpp
 #include<iostream>
 ```
-bits/stdc++.h includes all the imports like iostream, string, math, algorithm etc. This reduces the number of import statements you need to write when writing a program.
+bits/stdc++.h includes all the header file like iostream, string, math, algorithm etc. This reduces the number of import statements you need to write when writing a program and you can use any stl container without worrying about importing the necessary header file.
 
 ### Strings
 
