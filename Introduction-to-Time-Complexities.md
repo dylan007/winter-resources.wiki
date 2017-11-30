@@ -1,8 +1,8 @@
 # Time Complexities
 You're trying to solve a problem. You think of an algorithm. You code it. But hold on a second. Is this algorithm worth implementing? Will this algorithm solve the problem efficiently? This is where Time complexities are useful. They help us decide whether certain algorithms can solve the problem within the required time and space constraints.
-We use Time complexities to compare the performance of two different algorithms. 
+Time Complexity is one of the most important features of comparison in the world of Algorithms.
 
-For example consider two different sorting algorithms, insertion and counting sort. Insertion sort has a time complexity of O(N^2) or quadratic time and Counting sort has a time complexity of O(N) or linear time. This is why Counting sort is more efficient than Insertion sort. We will get into Big O later in this tutorial. 
+For example consider two different sorting algorithms, insertion and counting sort. [Insertion sort](https://en.wikipedia.org/wiki/Insertion_sort) has a time complexity of O(N^2) or quadratic time and [Counting sort](https://en.wikipedia.org/wiki/Counting_sort) has a time complexity of O(N) or linear time. This is how we determine Counting sort to be more efficient than Insertion sort. We will get into Big O later in this tutorial. 
 
 ## Simple Analysis
 Let's look at an example code, 
