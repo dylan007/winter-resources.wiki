@@ -37,7 +37,7 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 &#937;-notation provides an _**asymptotic lower bound**_. For a given function g(n), we denote &#937;(g(n)) the set of functions
 
 
-![](http://latex2png.com/output//latex_da544d3c23427ea3fd4fb2a8b8eaa820.png)  
+![](http://latex2png.com/output//latex_ebd4187af07e856cb6c34896ad72cfac.png)  
 
 ![Big Omega](http://www.includehelp.com/data-structure-tutorial/images/figure2.gif)
 
@@ -49,7 +49,7 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 
 
 
-![](http://latex2png.com/output//latex_0eb402ac1f5b504a054177b5317d2871.png)   
+![](http://latex2png.com/output//latex_f262f9d1fc5659ba05b48978ea38b12e.png)   
 
 ![Big Theta](https://i.stack.imgur.com/4U2AF.gif)
 
@@ -58,7 +58,7 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 ## Big O
 &#927;-notation provides an _**asymptotic upper bound**_. For a given function g(n), we denote &#927;(g(n)) the set of functions
 
-![](http://latex2png.com/output//latex_8fc595130c5c2cc9da2f43f76dc07164.png)
+![](http://latex2png.com/output//latex_bff68b92604c2b909615300ea651518c.png)
 
 
 ![Big O](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAlDAAAAJGJiNmI2MTM4LWEyMGEtNDJhZS1hNjc2LWQ5NGNkYjIwNTkxMg.jpg)
