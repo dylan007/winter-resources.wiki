@@ -57,7 +57,8 @@ def fibonacci(x):
 	return fibonacci(x - 1) + fibonacci(x - 2)
 ```
 
-Here ``if(x == 0 || x == 1) `` is the base case and it returns when x = 0 or x = 1 and ``return fibonacci(x - 1) + fibonacci(x - 2)`` is the recursive call.
+Here ``if(x == 0 || x == 1) `` is the base case and it returns when x = 0 or x = 1 and 
+``return fibonacci(x - 1) + fibonacci(x - 2)`` is the recursive call.
 We can verify that the recursive call can never go below 1 or 0 as long as the initial input is valid because it is taken care of by the base case thus we never go past the base case.
 Also we see that with every call to the function x is getting smaller and thus closer to the base case of 0 or 1.
 
