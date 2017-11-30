@@ -133,3 +133,9 @@ int binsearch(int arr[],int low,int mid)
 ![Common Time complexities](https://cdn-images-1.medium.com/max/1682/1*HwLR-DKk0lYNEMpkH475kg.png)
 
 ___
+
+# Further Reading
+1. Chapter 1,3 of Introduction to Algorithms, Second Edition, by Thomas Cormen, Charles Leiserson, Ronald Rivest, Clifford Stein.
+2. https://www.topcoder.com/community/data-science/data-science-tutorials/computational-complexity-section-1/
+3. https://www.cs.cmu.edu/~adamchik/15-121/lectures/Algorithmic%20Complexity/complexity.html
+4. https://www.hackerearth.com/practice/basic-programming/complexity-analysis/time-and-space-complexity/tutorial/
