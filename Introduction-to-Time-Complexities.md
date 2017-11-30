@@ -100,4 +100,7 @@ int binsearch(int arr[],int low,int mid)
     return binsearch(arr,low,mid-1);
 }
 ``` 
+> The logarithm is base 2, i.e, log<sub>2</sub>N
+
+# Comparison between standard complexities
 ![Common Time complexities](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Comparison_computational_complexity.svg/250px-Comparison_computational_complexity.svg.png)
