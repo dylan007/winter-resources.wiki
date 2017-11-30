@@ -1,5 +1,8 @@
 The C++ STL or standard template library is a collection of standard data structures and algorithms. This makes it easier for a competitive programming write code quickly and without many bugs.For competitive coding , a good understanding of the STL is important.
-As you practice, you will come across uses of many STL functions and start understanding when you can use a particular function or container from the STL.Here, I will cover the basics of STL to get you started. After this, you can look up things as when you come across them will practicing.
+
+As you practice, you will come across uses of many STL functions and start understanding when you can use a particular function or container from the STL.Here, I will cover the basics of STL to get you started. After this, you can look up things as and when you come across them while practicing.
+
+I have also added some additional resources at the end of the document. However, I suggest you move on to these only when you complete this document.
 
 ### Header Files
 To import all the functionalities of the STL, use
@@ -14,7 +17,7 @@ bits/stdc++.h includes all the header file like iostream, string, math, algorith
 
 ### Strings
 
-After PSUC , you are probably used to declaring a string using an array of chars. C++ also offers a string class that makes string handling easier.
+After PSUC , you are probably used to declaring a string using an array of chars. C++ offers a string class that makes string handling easier.
 
 The following code snippet shows how to declaring and use a string :
 
@@ -36,11 +39,9 @@ int main()
 #### Inputting , Concatenating , Comparing Strings
 A major advantage of using string class instead of character array is that you don't need to know the size of the string while declaring it.
 
-Concatenating strings is also easier with the string class. You can just add two strings using the '+' operator.
+Concatenating strings is also easier with the string class. You can concatenate two strings using the '+' operator.
 
-For comparing if two strings are equal , you can either use the relaional operators('<' , '>' , '==' , "!=").Another way is using the
-compare function.
-
+For comparing if two strings are equal , you can either use the relational operators('<' , '>' , '==' , "!="). Another way is using the compare function.
 ```cpp
 #include<bits/stdc++.h>
 using namespace std;
@@ -89,7 +90,7 @@ int main()
 
 ### Vectors
 
-A vector is a container i.e. somthing you can use to store many elements together. It is similar to an array but with added functionalities.
+A vector is a container i.e. something you can use to store many elements together. It is similar to an array but with added functionalities.
 
 You don't need to know the size of a vector when declaring it. You can also get a vector's length and resize a vector at runtime.
 
@@ -114,7 +115,7 @@ int main()
   vector<int> v2; // Here, we are not declaring the size of the vector
 
   int len = v2.size(); // v.size() returns the size of the vector
-  cout<<"Initial size of v2 is "<<len<<endl; // Output is 0, becuase we have not specified the size of the vector yet.
+  cout<<"Initial size of v2 is "<<len<<endl; // Output is 0, because we have not specified the size of the vector yet.
 
   {
     for(int i=0 ; i < 15 ; i++)
@@ -142,7 +143,7 @@ using namespace std;
 int main()
 {
   vector<string> v1(10,"Hello"); // Declaring a vector of of size 10 that holds strings.Each index in the vector
-                                 // is initialised to the value "Hello"
+                                 // is initialized to the value "Hello"
   for(int i=0 , n = v1.size() ; i<10 ; i++)
   {
     cout<<"Replacing "<<v1[i]<<" with ";
@@ -153,7 +154,7 @@ int main()
   v1.resize(20); // Resizing the vector to 20
 
   for(int i=10 ; i<19 ; i++) v1[i] = "Hello";
-  vector<string> v2 = v1 ; // Here v2 is initliased with the same size and values as v1
+  vector<string> v2 = v1 ; // Here v2 is initialized with the same size and values as v1
 
   for(int i=0 , n = v2.size() ; i<n ; i++) cout<<v2[i]<<" ";
   cout<<endl;
@@ -195,3 +196,10 @@ int a=1 , b=2 , c=3 , d=4;
 int maximum = max(max(a , b) , max(c , d)); // maximum of four numbers
 int minimum = min(min(a , b) , min(c , d)); // minimum of four numbers
 ```
+
+#### Further Reading
+* [TopCoder STL Tutorial Part 1](https://www.topcoder.com/community/data-science/data-science-tutorials/power-up-c-with-the-standard-template-library-part-1/#containers)
+* [TopCoder STL Tutorial Part 2](https://www.topcoder.com/community/data-science/data-science-tutorials/power-up-c-with-the-standard-template-library-part-2/)
+* [STL Basics GeeksforGeeks](http://www.geeksforgeeks.org/cpp-stl-tutorial/)
+* [Pairs](http://www.geeksforgeeks.org/pair-in-cpp-stl/)
+* [Maps in STL](http://www.geeksforgeeks.org/map-associative-containers-the-c-standard-template-library-stl/)
