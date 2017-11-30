@@ -57,3 +57,46 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 ![Big Theta](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAlDAAAAJGJiNmI2MTM4LWEyMGEtNDJhZS1hNjc2LWQ5NGNkYjIwNTkxMg.jpg)
 
 >In summary &#927;(N) means it takes at most N steps.
+In general we use the Big O notation for analyzing algorithms because that allows us to determine the resources needed 
+
+# Common Complexities
+We will now look into some of the most common complexities.
+## Constant Time or &#927;(1)
+This is when the algorithm runs in constant time ,i.e, doesn't depend on the size of the input. For example,
+```cpp
+int start = 10;
+int end = 20;
+int mid;
+mid = (start + end)/2;
+```
+
+## Linear Time or &#927;(N)
+This is when the runtime of the algorithm grows linearly with the size of the input. For example,
+```cpp
+for(int i=0;i<n;i++)
+    cout << i << endl;
+```
+
+## Quadratic Time or &#927;(N<sup>2</sup>)
+This is when the algorithm runs in constant time ,i.e, doesn't depend on the size of the input. For example,
+```cpp
+for(int i=0;i<n;i++)
+{
+    for(int j=0;j<n;j++)
+        cout << i+j << endl;
+}
+```
+
+## Logarithmic Time or &#927;(log N)
+This is when the algorithm breaks down into two subproblems. For example, the binary search algorithm follows &#927;(log N) complexity.
+```cpp
+int binsearch(int arr[],int low,int mid)
+{
+    int mid = (low + high)/2;
+    if(item == arr[mid])
+        return mid;
+    if(item > arr[mid])
+        return binsearch(arr,mid+1,high);
+    return binsearch(arr,low,mid-1);
+}
+``` 
