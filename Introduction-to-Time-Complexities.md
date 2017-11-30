@@ -54,10 +54,33 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 
 <img src="http://latex.codecogs.com/gif.latex?O(g(n))&space;=&space;\{&space;f(n)&space;:&space;\text{there&space;exist&space;positive&space;constants&space;}&space;c&space;\text{&space;and&space;}&space;n_{0}&space;\text{&space;such&space;that&space;}&space;0&space;\leq&space;f(n)&space;\leq&space;cg(n)\text{&space;for&space;all&space;}&space;n&space;\geq&space;n_{0}&space;\}" title="O(g(n)) = \{ f(n) : \text{there exist positive constants } c \text{ and } n_{0} \text{ such that } 0 \leq f(n) \leq cg(n)\text{ for all } n \geq n_{0} \}" />
 
-![Big Theta](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAlDAAAAJGJiNmI2MTM4LWEyMGEtNDJhZS1hNjc2LWQ5NGNkYjIwNTkxMg.jpg)
+![Big O](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAlDAAAAJGJiNmI2MTM4LWEyMGEtNDJhZS1hNjc2LWQ5NGNkYjIwNTkxMg.jpg)
 
 >In summary &#927;(N) means it takes at most N steps.
-In general we use the Big O notation for analyzing algorithms because that allows us to determine the resources needed 
+>**In general we use the Big O notation for analyzing algorithms because it gives us an upper bound, and we are mostly concerned with the worst case scenarios.** 
+
+
+Let's look an example block of code,
+```
+block 1 // runs in linear time
+block 2 // runs in quadratic time
+block 3 // runs in constant time
+``` 
+Now to calculate the overall time complexity of the above block of code, we can write the time function as the sum of runtimes of the individual blocks of code. That function would look like,
+
+![](http://latex2png.com/output//latex_626df39049f070c339b6d11d3838473b.png)
+
+This can be expanded as,
+
+![](http://latex2png.com/output//latex_684e4f74bc6b41f0b2b7af3359992a39.png)
+
+Since the Big O complexity gives us an upper bound, we can reduce that to,
+
+![](http://latex2png.com/output//latex_d3b7ace5a4ea00de878dde4b34fc3e8f.png)
+
+This equation ultimately boils down to   
+
+![](http://latex2png.com/output//latex_5e1754d7f49e0b609f4a275b80c1a99a.png)
 
 # Common Complexities
 We will now look into some of the most common complexities.
@@ -102,5 +125,11 @@ int binsearch(int arr[],int low,int mid)
 ``` 
 > The logarithm is base 2, i.e, log<sub>2</sub>N
 
+
+
 # Comparison between standard complexities
-![Common Time complexities](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Comparison_computational_complexity.svg/250px-Comparison_computational_complexity.svg.png)
+
+
+![Common Time complexities](https://cdn-images-1.medium.com/max/1682/1*HwLR-DKk0lYNEMpkH475kg.png)
+
+___
