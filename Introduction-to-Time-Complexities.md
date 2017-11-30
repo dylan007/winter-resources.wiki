@@ -37,7 +37,7 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 &#937;-notation provides an _**asymptotic lower bound**_. For a given function g(n), we denote &#937;(g(n)) the set of functions
 
 
-![](http://latex2png.com/output//latex_ebd4187af07e856cb6c34896ad72cfac.png)  
+![](http://latex2png.com/output//latex_92dec614768013d1b8cef31847b60052.png)  
 
 ![Big Omega](http://www.includehelp.com/data-structure-tutorial/images/figure2.gif)
 
