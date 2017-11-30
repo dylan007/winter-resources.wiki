@@ -49,7 +49,7 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 
 >In summary &#920;(N) means it takes at least N steps and at most N steps.
 
-## Big Oh O
+## Big O
 &#927;-notation provides an _**asymptotic upper bound**_. For a given function g(n), we denote &#927;(g(n)) the set of functions
 
 <img src="http://latex.codecogs.com/gif.latex?O(g(n))&space;=&space;\{&space;f(n)&space;:&space;\text{there&space;exist&space;positive&space;constants&space;}&space;c&space;\text{&space;and&space;}&space;n_{0}&space;\text{&space;such&space;that&space;}&space;0&space;\leq&space;f(n)&space;\leq&space;cg(n)\text{&space;for&space;all&space;}&space;n&space;\geq&space;n_{0}&space;\}" title="O(g(n)) = \{ f(n) : \text{there exist positive constants } c \text{ and } n_{0} \text{ such that } 0 \leq f(n) \leq cg(n)\text{ for all } n \geq n_{0} \}" />
