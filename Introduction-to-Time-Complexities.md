@@ -37,7 +37,7 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 &#937;-notation provides an _**asymptotic lower bound**_. For a given function g(n), we denote &#937;(g(n)) the set of functions
 
 
-<img src="http://latex.codecogs.com/gif.latex?\Omega(g(n))&space;=&space;\{&space;f(n)&space;:&space;\text{there&space;exist&space;positive&space;constants&space;c&space;and&space;k&space;such&space;that&space;}&space;0&space;\leq&space;cg(n)&space;\leq&space;f(n)&space;\text{&space;for&space;all&space;}&space;n&space;\geq&space;k&space;\}" title="\Omega(g(n)) = \{ f(n) : \text{there exist positive constants c and k such that } 0 \leq cg(n) \leq f(n) \text{ for all } n \geq k \}" />    
+![](http://latex2png.com/output//latex_da544d3c23427ea3fd4fb2a8b8eaa820.png)  
 
 ![Big Omega](http://www.includehelp.com/data-structure-tutorial/images/figure2.gif)
 
@@ -47,7 +47,9 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 ## Big Theta
 &#920;-notation provides an _**asymptotic tight bound**_. For a given function g(n), we denote &#920;(g(n)) the set of functions
 
-<img src="http://latex.codecogs.com/gif.latex?\Theta(g(n))&space;=&space;\{&space;f(n)&space;:&space;\text{there&space;exist&space;positive&space;constants&space;}&space;c_{1},c_{2}&space;\text{&space;and&space;}&space;n_{0}&space;\text{&space;such&space;that&space;}&space;0&space;\leq&space;c_{1}g(n)&space;\leq&space;f(n)&space;\leq&space;c_{2}g(n)\text{&space;for&space;all&space;}&space;n&space;\geq&space;n_{0}&space;\}" title="\Theta(g(n)) = \{ f(n) : \text{there exist positive constants } c_{1},c_{2} \text{ and } n_{0} \text{ such that } 0 \leq c_{1}g(n) \leq f(n) \leq c_{2}g(n)\text{ for all } n \geq n_{0} \}" />    
+
+
+![](http://latex2png.com/output//latex_0eb402ac1f5b504a054177b5317d2871.png)   
 
 ![Big Theta](https://i.stack.imgur.com/4U2AF.gif)
 
@@ -56,7 +58,8 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 ## Big O
 &#927;-notation provides an _**asymptotic upper bound**_. For a given function g(n), we denote &#927;(g(n)) the set of functions
 
-<img src="http://latex.codecogs.com/gif.latex?O(g(n))&space;=&space;\{&space;f(n)&space;:&space;\text{there&space;exist&space;positive&space;constants&space;}&space;c&space;\text{&space;and&space;}&space;n_{0}&space;\text{&space;such&space;that&space;}&space;0&space;\leq&space;f(n)&space;\leq&space;cg(n)\text{&space;for&space;all&space;}&space;n&space;\geq&space;n_{0}&space;\}" title="O(g(n)) = \{ f(n) : \text{there exist positive constants } c \text{ and } n_{0} \text{ such that } 0 \leq f(n) \leq cg(n)\text{ for all } n \geq n_{0} \}" />
+![](http://latex2png.com/output//latex_8fc595130c5c2cc9da2f43f76dc07164.png)
+
 
 ![Big O](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAlDAAAAJGJiNmI2MTM4LWEyMGEtNDJhZS1hNjc2LWQ5NGNkYjIwNTkxMg.jpg)
 
