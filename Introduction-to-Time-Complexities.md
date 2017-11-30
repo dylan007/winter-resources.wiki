@@ -60,7 +60,7 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 >**In general we use the Big O notation for analyzing algorithms because it gives us an upper bound, and we are mostly concerned with the worst case scenarios.** 
 
 
-Let's look an example block of code,
+Let's look an example code. Consider that this code contains three different blocks which run sequentially , one after the other.
 ```
 block 1 // runs in linear time
 block 2 // runs in quadratic time
@@ -139,3 +139,4 @@ ___
 2. https://www.topcoder.com/community/data-science/data-science-tutorials/computational-complexity-section-1/
 3. https://www.cs.cmu.edu/~adamchik/15-121/lectures/Algorithmic%20Complexity/complexity.html
 4. https://www.hackerearth.com/practice/basic-programming/complexity-analysis/time-and-space-complexity/tutorial/
+5. http://bigocheatsheet.com/ - contains complexities of standard sorting algorithms and standard data structures
