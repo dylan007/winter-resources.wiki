@@ -61,6 +61,20 @@ The function _g ( n )_ can be said to be a lower bound of _f ( n )_. We can then
 
 ![Big Theta](https://i.stack.imgur.com/4U2AF.gif)
 
+The graph shows that the function _g ( n )_ forms both the upper and lower bound for the function _f ( n )_ with the right constants c1 and c2. Consider,
+
+![](http://latex2png.com/output//latex_141b779f89069e167ccb27c972fba5ec.png)
+
+
+![](http://latex2png.com/output//latex_856b7d8c66c537e9aafa383237609fa7.png)
+
+![](http://latex2png.com/output//latex_d7386f9413ebf4e6c57657ef21f52c6a.png)
+
+
+The function _g ( n )_ can be called an _**asymptotic tight bound**_ of _f ( n )_. We can then say that, 
+
+![](http://latex2png.com/output//latex_2e148d98f799cdcdd8c3162691eba774.png)
+
 
 ## Big O
 &#927;-notation provides an _**asymptotic upper bound**_. For a given function g(n), we denote &#927;(g(n)) the set of functions
