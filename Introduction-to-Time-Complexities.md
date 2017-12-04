@@ -41,6 +41,9 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 
 ![Big Omega](http://www.includehelp.com/data-structure-tutorial/images/figure2.gif)
 
+The graph shows that the function _g ( n )_ forms a lower bound for the function _f ( n )_.  
+
+
 >In summary &#937;(N) means it takes at least N steps.
 
 
@@ -53,7 +56,6 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 
 ![Big Theta](https://i.stack.imgur.com/4U2AF.gif)
 
->In summary &#920;(N) means it takes at least N steps and at most N steps.
 
 ## Big O
 &#927;-notation provides an _**asymptotic upper bound**_. For a given function g(n), we denote &#927;(g(n)) the set of functions
