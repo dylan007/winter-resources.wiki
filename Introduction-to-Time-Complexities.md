@@ -41,8 +41,13 @@ Let us dive into the different notations used for Algorithmic Complexities. Ther
 
 ![Big Omega](http://www.includehelp.com/data-structure-tutorial/images/figure2.gif)
 
-The graph shows that the function _g ( n )_ forms a lower bound for the function _f ( n )_.  
+The graph shows that the function _g ( n )_ forms a lower bound for the function _f ( n )_. Consider,
 
+![](http://latex2png.com/output//latex_bafb44bd7c89271effd927bb6f3e8183.png)
+
+The function _g ( n )_ can be said to be a lower bound of _f ( n )_. We can then say that, 
+
+![](http://latex2png.com/output//latex_1d4b703c37b4e89b15609799d6184a79.png)
 
 >In summary &#937;(N) means it takes at least N steps.
 
