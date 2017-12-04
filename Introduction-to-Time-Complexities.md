@@ -108,7 +108,7 @@ for(int i=0;i<n;i++)
 ```
 
 ## Quadratic Time or &#927;(N<sup>2</sup>)
-This is when the algorithm runs in constant time ,i.e, doesn't depend on the size of the input. For example,
+This is when the runtime of the algorithm grows quadratically with respect to the size of the input. For example,
 ```cpp
 for(int i=0;i<n;i++)
 {
