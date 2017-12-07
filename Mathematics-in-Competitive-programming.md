@@ -1,4 +1,4 @@
-# Mathematics for Competitive Coding
+
 
 The field of Computer Science is built on the field of Mathematics. All the algorithms that we learn are derived from a mathematical point of view. A majority of the Competitive Coding problems that you'll encounter will have some mathematical logic or trick. Most of the times, math helps us solve the question within the necessary time constraints. In this tutorial, we'll be looking into some of the most common mathematical concepts in competitive coding.
 
