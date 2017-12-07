@@ -78,7 +78,7 @@ We can see that the largest factor excluding 10 is 5. The implementation in C++ 
 ```cpp
 bool isPrime(int x)
 {
-    for(int i=2;i<n/2;i++)
+    for(int i=2;i<x/2;i++)
     {
         if(x%i == 0)
             return false;
@@ -100,7 +100,7 @@ This contradicts our assumption that a*b = n. Hence one of them has to be less t
 ```cpp
 bool isPrime(int x)
 {
-    for(int i=0;i*i<=n;i++)
+    for(int i=0;i*i<=x;i++)
     {
         if(x%i == 0)
             return false;
