@@ -106,7 +106,9 @@ a[2:]
 a[:]
 ```
 
-here these 3 will have the values of 'He', 'llo world!' and 'Hello world!' respectively.
+Here these 3 will have the values of 'He', 'llo world!' and 'Hello world!' respectively.
+```a[i:j:step]``` will give us the substring from i to j-1, with characters only after every step value. For example,
+```a[i:j:2]``` will give the string from i to j-1 with step 2, or alternate characters from i to j. This make reversing a list very easy for us. Reversing a list can be done by l[::-1]. This means the whole list with -1 step or reverse step.
 
 Substring algorithm
 ---
