@@ -166,7 +166,7 @@ cout<< b;
 
 notice here that the returned value is a ``constant char *`` and thus cannot be edited.
 
-### find
+#### find
 ``int find(string)``
 This can be used to find the first occurance of the input string in the base string.
 
