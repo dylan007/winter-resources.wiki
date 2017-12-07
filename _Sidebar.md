@@ -6,3 +6,5 @@
 * [Introduction to Java](https://github.com/dylan007/winter-resources/wiki/Introduction-to-java)
 # Task 1
 * [Introduction to Recursion](https://github.com/dylan007/winter-resources/wiki/Introduction-to-Recursion)
+# Task 2
+* [Mathematics for Competitive Programming](https://github.com/dylan007/winter-resources/wiki/Mathematics-in-Competitive-programming)
