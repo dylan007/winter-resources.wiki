@@ -185,17 +185,17 @@ System.out.println(a.charAt(0));
 
 The above code outputs the character 'H'
 
-### equals
+#### equals
 ``bool equals(String)``
 This method checks if the two objects are equal or not.
 
 __Note:__ equals is used over the '==' sign because the '==' sign compares the references and if the references point to different objects which have the same value it still evaluates to false.
 
-### indexOf
+#### indexOf
 ``int indexOf(char/String)``
 This method returns the first occurence of the character/substring that is passed.
 
-### toCharArray
+#### toCharArray
 ``char[] toCharArray(void)``
 Works similar to the c_str function in C++
 
