@@ -9,3 +9,5 @@
 # Task 2
 * [Mathematics for Competitive Programming](https://github.com/dylan007/winter-resources/wiki/Mathematics-in-Competitive-programming)
 * [String and String Functions](https://github.com/dylan007/winter-resources/wiki/Strings-and-String-Functions)
+# Task 3
+* [Binary Search](https://github.com/dylan007/winter-resources/wiki/binary-search)
