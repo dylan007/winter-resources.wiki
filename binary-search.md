@@ -51,7 +51,7 @@ int binary_search(int a[] , int n , int key)
   int left,right,mid;
   left = 0 ; right = n-1;
 
-  while(l<r)
+  while(left <= right)
   {
     mid = left + (right-left)/2;
 
